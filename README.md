@@ -102,6 +102,26 @@ Do not put secrets in `NEXT_PUBLIC_*` variables; they are exposed to the browser
 - CORS allows `localhost:3000` and `127.0.0.1:3000` by default; add origins in `.env` if you use another host.
 - The backend smoke script lives at [`backend/scripts/smoke_test.py`](backend/scripts/smoke_test.py).
 
+## Publishing to GitHub
+
+This repo was initialized with `main` as the default branch and an initial commit.
+
+1. Create an **empty** repository on GitHub (no README, no `.gitignore`), for example named `testloom`.
+2. From the **repository root** (`testloom/`):
+
+```bash
+git remote add origin https://github.com/YOUR_USER/testloom.git
+git push -u origin main
+```
+
+Use SSH instead if you prefer: `git@github.com:YOUR_USER/testloom.git`.
+
+If GitHub CLI is installed and you are logged in (`gh auth login`), you can create and push in one step from `testloom/`:
+
+```bash
+gh repo create testloom --private --source=. --remote=origin --push
+```
+
 ## License
 
 No license file is bundled in this template; add one if you distribute the project.
