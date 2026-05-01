@@ -1,0 +1,17 @@
+{
+  "name": "testloom-solution",
+  "private": true,
+  "description": "TestLoom — open testloom.code-workspace. Frontend and backend are independent projects.",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "start:frontend": "npm run start --prefix frontend",
+    "lint:frontend": "npm run lint --prefix frontend",
+    "install:frontend": "npm install --prefix frontend",
+    "dev:backend": "node -e \"require('child_process').spawnSync('python',['-m','uvicorn','app.main:app','--reload','--host','127.0.0.1','--port','8000'],{cwd:'backend',stdio:'inherit'})\"",
+    "install:backend": "python -m pip install -r backend/requirements.txt"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

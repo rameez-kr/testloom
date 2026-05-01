@@ -1,0 +1,36 @@
+# Root (solution)
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Dependencies & build output
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# Env & secrets (keep .env.example tracked)
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Backend / local data
+backend/testloom.db
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.venv/
+backend/venv/
+
+# Python (if tools run from repo root)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+*.swp
+*.pem
